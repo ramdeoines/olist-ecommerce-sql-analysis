@@ -23,3 +23,9 @@ WHERE o.order_status = 'delivered'
 GROUP BY category
 ORDER BY revenue DESC
 LIMIT 15;
+
+-- FINDING:
+-- Total delivered revenue is roughly R$13.2M. The top 5 categories bring in
+-- about 40% of it, and the top 15 about 76%. health_beauty leads (9.3%).
+-- watches_gifts is 2nd by revenue with far fewer orders than bed_bath_table,
+-- because its average order value is about twice as high (about R$212 vs R$110).
